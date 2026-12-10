@@ -1,0 +1,71 @@
+{
+  "name": "@codexapi/codexclaude",
+  "version": "2.0.53",
+  "description": "MagnetAPI.org codexclaude coding CLI with the full public model catalogue, led by Claude Opus 5.5 and ChatGPT 6.2 SOL.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "bin": {
+    "codexclaude": "bin/codexclaude.js"
+  },
+  "files": [
+    "bin",
+    "scripts",
+    "README.md",
+    "CUSTOMIZATIONS.md",
+    "codexclaude.md",
+    "LICENSE",
+    "NOTICE",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "scripts": {
+    "test": "node --test test/hosted-native.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@iarna/toml": "2.2.5"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "codex",
+    "claude",
+    "opus",
+    "codexapi",
+    "coding-cli"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://codexapi.pro"
+  },
+  "optionalDependencies": {
+    "@codexapi/coderx-linux-x64": "npm:@codexapi/codexclaude@2.0.53-linux-x64",
+    "@codexapi/coderx-linux-arm64": "npm:@codexapi/codexclaude@2.0.53-linux-arm64",
+    "@codexapi/coderx-darwin-x64": "npm:@codexapi/codexclaude@2.0.48-darwin-x64",
+    "@codexapi/coderx-darwin-arm64": "npm:@codexapi/codexclaude@2.0.53-darwin-arm64",
+    "@codexapi/coderx-win32-x64": "npm:@codexapi/codexclaude@2.0.48-win32-x64",
+    "@codexapi/coderx-win32-arm64": "npm:@codexapi/codexclaude@2.0.48-win32-arm64"
+  },
+  "managedRuntime": {
+    "upstreamPackage": "@openai/codex",
+    "upstreamVersion": "0.175.0",
+    "packageVersion": "2.0.53",
+    "sourceTag": "rust-v0.175.0",
+    "sourceSha256": "d728fdbd333ac35c8534b280ce9fede3b6bec0482d7e70cb06af31b79bfd2e44",
+    "brandingPatchSha256": "b8ddffb77c9fe633bbbe1307abcac60dd752e25e48203394f77f44c5d7d52906",
+    "retained": {
+      "upstreamVersion": "0.167.2",
+      "packageVersion": "2.0.48",
+      "sourceTag": "rust-v0.167.2",
+      "sourceSha256": "a2c669c56d42a9152edaa41f61572354113d03f8e2aa56dd4384ce4584d79289",
+      "brandingPatchSha256": "b97f6b5e3b51f377be2b5f5d5920e579ef7e96a40e5470379aee4e05aaf26ba0",
+      "platforms": [
+        "darwin-x64",
+        "win32-x64",
+        "win32-arm64"
+      ]
+    }
+  }
+}
