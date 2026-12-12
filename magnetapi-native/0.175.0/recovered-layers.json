@@ -1,0 +1,202 @@
+{
+  "identity": {
+    "revision": "bd8927cd4469a2c86b60a1a12d6e5612f04b007d",
+    "workflow": "cbb7183e-ae37-42dd-a9a7-e86d0728abec",
+    "pipeline": "e162c523-ebc8-4465-b8e7-b00c36dd2875",
+    "target": "x86_64-pc-windows-msvc",
+    "compiler": "rustc 1.99.1 (58cf8f9c3 2026-10-13)",
+    "cwd": "C:\\Users\\circleci\\magnetapi-native-0175",
+    "lock": "04d7344bd9fe4ec972183362bc3b2d7c6f21a52edcbc25be14aeb638aaabee9a",
+    "patch": "b8ddffb77c9fe633bbbe1307abcac60dd752e25e48203394f77f44c5d7d52906",
+    "msvc": "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\",
+    "os": "10.0.20348"
+  },
+  "layers": [
+    [
+      {
+        "name": "metadata/receipt.json",
+        "url": "https://output.circle-artifacts.com/output/job/55a301d4-ed0f-40cc-9d2b-7d8f7eb4bfd9/artifacts/0/compilation-cache/workflow-e162c523-ebc8-4465-b8e7-b00c36dd2875/part-1/metadata/receipt.json",
+        "bytes": 817058,
+        "sha256": "3e6a362351f22acccc9a91572281119e23a687b41fcfbdd5d68f141d91734281"
+      },
+      {
+        "name": "band-0/chunk-000.bin",
+        "url": "https://output.circle-artifacts.com/output/job/55a301d4-ed0f-40cc-9d2b-7d8f7eb4bfd9/artifacts/0/compilation-cache/workflow-e162c523-ebc8-4465-b8e7-b00c36dd2875/part-1/band-0/chunk-000.bin",
+        "bytes": 67108864,
+        "sha256": "98e1cddecc868fd7f92192eaee3eb7a393b956beff1b463a52d9f400020f8147"
+      },
+      {
+        "name": "band-0/chunk-001.bin",
+        "url": "https://output.circle-artifacts.com/output/job/55a301d4-ed0f-40cc-9d2b-7d8f7eb4bfd9/artifacts/0/compilation-cache/workflow-e162c523-ebc8-4465-b8e7-b00c36dd2875/part-1/band-0/chunk-001.bin",
+        "bytes": 67108864,
+        "sha256": "e36b2fb24702c66b77ba9e51ca033e022cb14f6c40adf22ab86813920e40341a"
+      },
+      {
+        "name": "band-0/chunk-002.bin",
+        "url": "https://output.circle-artifacts.com/output/job/55a301d4-ed0f-40cc-9d2b-7d8f7eb4bfd9/artifacts/0/compilation-cache/workflow-e162c523-ebc8-4465-b8e7-b00c36dd2875/part-1/band-0/chunk-002.bin",
+        "bytes": 67108864,
+        "sha256": "beba5ea9020fa45080f5d573719278d3fef8e882dd14781fb26584393cb2647d"
+      },
+      {
+        "name": "band-0/chunk-003.bin",
+        "url": "https://output.circle-artifacts.com/output/job/55a301d4-ed0f-40cc-9d2b-7d8f7eb4bfd9/artifacts/0/compilation-cache/workflow-e162c523-ebc8-4465-b8e7-b00c36dd2875/part-1/band-0/chunk-003.bin",
+        "bytes": 67108864,
+        "sha256": "fa672b289205b4a142b78432a75a5c6ae183078d87bbe46d29f12ac904b73674"
+      },
+      {
+        "name": "band-0/chunk-004.bin",
+        "url": "https://output.circle-artifacts.com/output/job/55a301d4-ed0f-40cc-9d2b-7d8f7eb4bfd9/artifacts/0/compilation-cache/workflow-e162c523-ebc8-4465-b8e7-b00c36dd2875/part-1/band-0/chunk-004.bin",
+        "bytes": 67108864,
+        "sha256": "dd4a501e2b80a71672860f477821c92b4ea7cb7a83c3bd9e72794a3974f24d30"
+      },
+      {
+        "name": "band-0/chunk-005.bin",
+        "url": "https://output.circle-artifacts.com/output/job/55a301d4-ed0f-40cc-9d2b-7d8f7eb4bfd9/artifacts/0/compilation-cache/workflow-e162c523-ebc8-4465-b8e7-b00c36dd2875/part-1/band-0/chunk-005.bin",
+        "bytes": 67108864,
+        "sha256": "64e08a612aa7a27229c94cc9b64e3da56d0ac2aaa590442c86b13acfde7729e7"
+      },
+      {
+        "name": "band-0/chunk-006.bin",
+        "url": "https://output.circle-artifacts.com/output/job/55a301d4-ed0f-40cc-9d2b-7d8f7eb4bfd9/artifacts/0/compilation-cache/workflow-e162c523-ebc8-4465-b8e7-b00c36dd2875/part-1/band-0/chunk-006.bin",
+        "bytes": 67108864,
+        "sha256": "ae88a501aad481ac20abdbb7ba6da4b406768f4679e83ab9362d7b52e003ea3f"
+      },
+      {
+        "name": "band-0/chunk-007.bin",
+        "url": "https://output.circle-artifacts.com/output/job/55a301d4-ed0f-40cc-9d2b-7d8f7eb4bfd9/artifacts/0/compilation-cache/workflow-e162c523-ebc8-4465-b8e7-b00c36dd2875/part-1/band-0/chunk-007.bin",
+        "bytes": 67108864,
+        "sha256": "bc3cbc5d7cb52eb39b01c058110279e95c3e3ea7f39dd1c1137fcbd3fc448eb5"
+      },
+      {
+        "name": "band-0/chunk-008.bin",
+        "url": "https://output.circle-artifacts.com/output/job/55a301d4-ed0f-40cc-9d2b-7d8f7eb4bfd9/artifacts/0/compilation-cache/workflow-e162c523-ebc8-4465-b8e7-b00c36dd2875/part-1/band-0/chunk-008.bin",
+        "bytes": 67108864,
+        "sha256": "3a337f2dff7e19edb7de528b2db405e552aa059995bbbde49229890f7e1b4256"
+      },
+      {
+        "name": "band-0/chunk-009.bin",
+        "url": "https://output.circle-artifacts.com/output/job/55a301d4-ed0f-40cc-9d2b-7d8f7eb4bfd9/artifacts/0/compilation-cache/workflow-e162c523-ebc8-4465-b8e7-b00c36dd2875/part-1/band-0/chunk-009.bin",
+        "bytes": 67108864,
+        "sha256": "e926db190187c48c5bbc54dff36623187835a4bf65094000258a9d4744a5fa06"
+      },
+      {
+        "name": "band-0/chunk-010.bin",
+        "url": "https://output.circle-artifacts.com/output/job/55a301d4-ed0f-40cc-9d2b-7d8f7eb4bfd9/artifacts/0/compilation-cache/workflow-e162c523-ebc8-4465-b8e7-b00c36dd2875/part-1/band-0/chunk-010.bin",
+        "bytes": 67108864,
+        "sha256": "66b7f56fc2d13a6d678f0c0555e2b56e7b74f18bf11f306fdaee918d03dccbef"
+      },
+      {
+        "name": "band-0/chunk-011.bin",
+        "url": "https://output.circle-artifacts.com/output/job/55a301d4-ed0f-40cc-9d2b-7d8f7eb4bfd9/artifacts/0/compilation-cache/workflow-e162c523-ebc8-4465-b8e7-b00c36dd2875/part-1/band-0/chunk-011.bin",
+        "bytes": 67108864,
+        "sha256": "ef8e020259072e3f3bfa8ecb8bd1555a75ff8633e48c1fd06537565315c1cb55"
+      },
+      {
+        "name": "band-0/chunk-012.bin",
+        "url": "https://output.circle-artifacts.com/output/job/55a301d4-ed0f-40cc-9d2b-7d8f7eb4bfd9/artifacts/0/compilation-cache/workflow-e162c523-ebc8-4465-b8e7-b00c36dd2875/part-1/band-0/chunk-012.bin",
+        "bytes": 67108864,
+        "sha256": "8aa84b36ea5337e21fef891e9187719d0f70ef2dc4c4466d11364e22a92a1ba8"
+      },
+      {
+        "name": "band-0/chunk-013.bin",
+        "url": "https://output.circle-artifacts.com/output/job/55a301d4-ed0f-40cc-9d2b-7d8f7eb4bfd9/artifacts/0/compilation-cache/workflow-e162c523-ebc8-4465-b8e7-b00c36dd2875/part-1/band-0/chunk-013.bin",
+        "bytes": 67108864,
+        "sha256": "db6f7081679fba143be0c2d9ac24a34465651d35ade672bae1ccf13c9d4ee7e6"
+      },
+      {
+        "name": "band-0/chunk-014.bin",
+        "url": "https://output.circle-artifacts.com/output/job/55a301d4-ed0f-40cc-9d2b-7d8f7eb4bfd9/artifacts/0/compilation-cache/workflow-e162c523-ebc8-4465-b8e7-b00c36dd2875/part-1/band-0/chunk-014.bin",
+        "bytes": 67108864,
+        "sha256": "d689ef5621edd93c95fee53d2126312f436ce5255b8934e10b3f050856eff01f"
+      },
+      {
+        "name": "band-0/chunk-015.bin",
+        "url": "https://output.circle-artifacts.com/output/job/55a301d4-ed0f-40cc-9d2b-7d8f7eb4bfd9/artifacts/0/compilation-cache/workflow-e162c523-ebc8-4465-b8e7-b00c36dd2875/part-1/band-0/chunk-015.bin",
+        "bytes": 33893643,
+        "sha256": "9c770668214b40633b9ffc10bb80e5ebe237bcb56a773bb07ca50ce7266e5a79"
+      }
+    ],
+    [
+      {
+        "name": "metadata/receipt.json",
+        "url": "https://output.circle-artifacts.com/output/job/8becc0bc-8a6e-45dd-abb4-e54977265d1f/artifacts/0/compilation-cache/workflow-e162c523-ebc8-4465-b8e7-b00c36dd2875/part-2/metadata/receipt.json",
+        "bytes": 175938,
+        "sha256": "b62bbd02719697859e68dd03b338648fbac073394b3504f368ba8fa3e86a32cc"
+      },
+      {
+        "name": "band-0/chunk-000.bin",
+        "url": "https://output.circle-artifacts.com/output/job/8becc0bc-8a6e-45dd-abb4-e54977265d1f/artifacts/0/compilation-cache/workflow-e162c523-ebc8-4465-b8e7-b00c36dd2875/part-2/band-0/chunk-000.bin",
+        "bytes": 67108864,
+        "sha256": "8c8cb106f2ba757bf886754ef841b17ee191f91edbd667d6d0a355985898b7d6"
+      },
+      {
+        "name": "band-0/chunk-001.bin",
+        "url": "https://output.circle-artifacts.com/output/job/8becc0bc-8a6e-45dd-abb4-e54977265d1f/artifacts/0/compilation-cache/workflow-e162c523-ebc8-4465-b8e7-b00c36dd2875/part-2/band-0/chunk-001.bin",
+        "bytes": 67108864,
+        "sha256": "044c51dad17737d00a02ed1b41e1ad518a2480ac20141dce9416189c6ae0f110"
+      },
+      {
+        "name": "band-0/chunk-002.bin",
+        "url": "https://output.circle-artifacts.com/output/job/8becc0bc-8a6e-45dd-abb4-e54977265d1f/artifacts/0/compilation-cache/workflow-e162c523-ebc8-4465-b8e7-b00c36dd2875/part-2/band-0/chunk-002.bin",
+        "bytes": 67108864,
+        "sha256": "2a592fc4eecb33867f1ffdbdc0535b6bfe73a3fbc1069e0b5b9730e7bc7cbb79"
+      },
+      {
+        "name": "band-0/chunk-003.bin",
+        "url": "https://output.circle-artifacts.com/output/job/8becc0bc-8a6e-45dd-abb4-e54977265d1f/artifacts/0/compilation-cache/workflow-e162c523-ebc8-4465-b8e7-b00c36dd2875/part-2/band-0/chunk-003.bin",
+        "bytes": 67108864,
+        "sha256": "f0af621c647521976a38cb5529ebcef7794ecc809b6a68a5c6b8744b2719b7ab"
+      },
+      {
+        "name": "band-0/chunk-004.bin",
+        "url": "https://output.circle-artifacts.com/output/job/8becc0bc-8a6e-45dd-abb4-e54977265d1f/artifacts/0/compilation-cache/workflow-e162c523-ebc8-4465-b8e7-b00c36dd2875/part-2/band-0/chunk-004.bin",
+        "bytes": 67108864,
+        "sha256": "bd7422e0d2ac05a6d2c246026bc1791c34f9935057902a915eeaef854b2917b9"
+      },
+      {
+        "name": "band-0/chunk-005.bin",
+        "url": "https://output.circle-artifacts.com/output/job/8becc0bc-8a6e-45dd-abb4-e54977265d1f/artifacts/0/compilation-cache/workflow-e162c523-ebc8-4465-b8e7-b00c36dd2875/part-2/band-0/chunk-005.bin",
+        "bytes": 33368123,
+        "sha256": "c815c235de985e49fc99a3c2178ffe764f1782e84e56dab2652558d6ff8796bd"
+      }
+    ],
+    [
+      {
+        "name": "metadata/receipt.json",
+        "url": "https://output.circle-artifacts.com/output/job/d756a342-49c0-4b03-b8e9-08d1bf8dcf93/artifacts/0/compilation-cache/workflow-e162c523-ebc8-4465-b8e7-b00c36dd2875/part-3/metadata/receipt.json",
+        "bytes": 118900,
+        "sha256": "c74d8cde2dbb6a0576f846381a207e48060d478c463e811ccda4049ba1453859"
+      },
+      {
+        "name": "band-0/chunk-000.bin",
+        "url": "https://output.circle-artifacts.com/output/job/d756a342-49c0-4b03-b8e9-08d1bf8dcf93/artifacts/0/compilation-cache/workflow-e162c523-ebc8-4465-b8e7-b00c36dd2875/part-3/band-0/chunk-000.bin",
+        "bytes": 67108864,
+        "sha256": "c0466f2ebc4a92eadd6eeb4075721c4ab546290e69ab668219bd0f05675bc47e"
+      },
+      {
+        "name": "band-0/chunk-001.bin",
+        "url": "https://output.circle-artifacts.com/output/job/d756a342-49c0-4b03-b8e9-08d1bf8dcf93/artifacts/0/compilation-cache/workflow-e162c523-ebc8-4465-b8e7-b00c36dd2875/part-3/band-0/chunk-001.bin",
+        "bytes": 67108864,
+        "sha256": "8479b557d788dcaa3eaa151e2eb5c8296562897429d09bb06369177f348167c5"
+      },
+      {
+        "name": "band-0/chunk-002.bin",
+        "url": "https://output.circle-artifacts.com/output/job/d756a342-49c0-4b03-b8e9-08d1bf8dcf93/artifacts/0/compilation-cache/workflow-e162c523-ebc8-4465-b8e7-b00c36dd2875/part-3/band-0/chunk-002.bin",
+        "bytes": 67108864,
+        "sha256": "1500e4c25da2239a82773106d6182d62270ad3a5e9593ef3c1a47b33e9beda52"
+      },
+      {
+        "name": "band-0/chunk-003.bin",
+        "url": "https://output.circle-artifacts.com/output/job/d756a342-49c0-4b03-b8e9-08d1bf8dcf93/artifacts/0/compilation-cache/workflow-e162c523-ebc8-4465-b8e7-b00c36dd2875/part-3/band-0/chunk-003.bin",
+        "bytes": 67108864,
+        "sha256": "b32aa8afd28c57edd0942265f4043f7e635d61d0726074078f0affaa896a865a"
+      },
+      {
+        "name": "band-0/chunk-004.bin",
+        "url": "https://output.circle-artifacts.com/output/job/d756a342-49c0-4b03-b8e9-08d1bf8dcf93/artifacts/0/compilation-cache/workflow-e162c523-ebc8-4465-b8e7-b00c36dd2875/part-3/band-0/chunk-004.bin",
+        "bytes": 54557498,
+        "sha256": "7c802b5992650b0eaf307804711def16a3471577ab9c010d7c8c4781e8dcc792"
+      }
+    ]
+  ]
+}
