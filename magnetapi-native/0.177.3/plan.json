@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "repository": "embire2/codex",
+  "branch": "magnetapi/coderx-01773-circle-darwin-20261212-v2",
+  "wrapperVersion": "2.0.55",
+  "runtimeVersion": "0.177.3",
+  "source": {
+    "tag": "rust-v0.177.3",
+    "commit": "58a34cdec07973026e933ce8ee6d436df11d22b9",
+    "url": "https://codeload.github.com/openai/codex/tar.gz/refs/tags/rust-v0.177.3",
+    "sha256": "dbdb81e2aedd59ed9e0fdcef95455e7a678eab42126622d42b7014291a590678",
+    "bytes": 25090804
+  },
+  "patchSha256": "9539600892500003833ae98b24f26d14309def435ffe4313b7be55de0d046b54",
+  "upstreamLockSha256": "0cc3dc3dd8dd7a0941d6b8412ce6f915186345ee171011d92cc0a035a43ae6ab",
+  "normalizedLockSha256": "65c0f74aa70fa209494a5e36fe77c858ed334d95af9ef06d6eec93e7aeb39733",
+  "platforms": [
+    {
+      "id": "linux-x64",
+      "version": "0.177.3-linux-x64",
+      "integrity": "sha512-l6avzBA53njl5CfebGNa2PN/sYb7QrNMgb598P9SRgpGmemNGVrt3IeW8Ov4ZCsZdMzkoZvl897mBzR+RjzRmg==",
+      "tarball": "https://registry.npmjs.org/@openai/codex/-/codex-0.177.3-linux-x64.tgz",
+      "os": [
+        "linux"
+      ],
+      "cpu": [
+        "x64"
+      ],
+      "runner": "ubuntu-22.04",
+      "target": "x86_64-unknown-linux-musl"
+    },
+    {
+      "id": "linux-arm64",
+      "version": "0.177.3-linux-arm64",
+      "integrity": "sha512-UKpOueFYuSQzb9g004tLHgrGbTTBSQ9NVU5AOLxI+urQkaXayKKrEUj5SJtnmdmm8ADSboSICNIT3EUplwoXPA==",
+      "tarball": "https://registry.npmjs.org/@openai/codex/-/codex-0.177.3-linux-arm64.tgz",
+      "os": [
+        "linux"
+      ],
+      "cpu": [
+        "arm64"
+      ],
+      "runner": "ubuntu-22.04-arm",
+      "target": "aarch64-unknown-linux-musl"
+    },
+    {
+      "id": "darwin-x64",
+      "version": "0.177.3-darwin-x64",
+      "integrity": "sha512-ofzyeHvPpOqMtcl0W1pz3SqaC4mPsHNUe+w5agMqPE+ru1exL+w3JWpvoyxUCo5X/koE7LwvvWW0zbJPtVSR+A==",
+      "tarball": "https://registry.npmjs.org/@openai/codex/-/codex-0.177.3-darwin-x64.tgz",
+      "os": [
+        "darwin"
+      ],
+      "cpu": [
+        "x64"
+      ],
+      "runner": "macos-15-intel",
+      "target": "x86_64-apple-darwin"
+    },
+    {
+      "id": "darwin-arm64",
+      "version": "0.177.3-darwin-arm64",
+      "integrity": "sha512-/4rFPacshtHKmpRinmg62hWbwsz0B6Wyg9obRGdqMxrRzMMIGIgaqudqZ7mJQY2GbOa7dG251WDX8Lwq1zGEow==",
+      "tarball": "https://registry.npmjs.org/@openai/codex/-/codex-0.177.3-darwin-arm64.tgz",
+      "os": [
+        "darwin"
+      ],
+      "cpu": [
+        "arm64"
+      ],
+      "runner": "macos-26",
+      "target": "aarch64-apple-darwin"
+    },
+    {
+      "id": "win32-x64",
+      "version": "0.177.3-win32-x64",
+      "integrity": "sha512-g/Z110M+NO7JN0xbQlGmR5WnTWIDSmzReURfSeJ6T7SW96DLQfvYF4GWL8Bh6asHrnAIlUYHugz44W9AFswIfg==",
+      "tarball": "https://registry.npmjs.org/@openai/codex/-/codex-0.177.3-win32-x64.tgz",
+      "os": [
+        "win32"
+      ],
+      "cpu": [
+        "x64"
+      ],
+      "runner": "windows-2025",
+      "target": "x86_64-pc-windows-msvc"
+    },
+    {
+      "id": "win32-arm64",
+      "version": "0.177.3-win32-arm64",
+      "integrity": "sha512-/0eb/Kjv35phOb7KxIETUL2rSA5loqpFgf232ZvYEcsa2z5uhT0A7UiuKmfmJyFrOMDqErzPgBCPT/u8yw4GJw==",
+      "tarball": "https://registry.npmjs.org/@openai/codex/-/codex-0.177.3-win32-arm64.tgz",
+      "os": [
+        "win32"
+      ],
+      "cpu": [
+        "arm64"
+      ],
+      "runner": "windows-11-arm",
+      "target": "aarch64-pc-windows-msvc"
+    }
+  ],
+  "zig": {
+    "x86_64-linux": {
+      "tarball": "https://ziglang.org/download/0.14.0/zig-linux-x86_64-0.14.0.tar.xz",
+      "shasum": "473ec26806133cf4d1918caf1a410f8403a13d979726a9045b421b685031a982",
+      "size": "49091960"
+    },
+    "aarch64-linux": {
+      "tarball": "https://ziglang.org/download/0.14.0/zig-linux-aarch64-0.14.0.tar.xz",
+      "shasum": "ab64e3ea277f6fc5f3d723dcd95d9ce1ab282c8ed0f431b4de880d30df891e4f",
+      "size": "44922728"
+    }
+  },
+  "goalTest": "goal_files::managed_compatibility_tests::saved_stock_goal_reference_remains_readable_and_owner_scoped",
+  "runnerPricingSource": "https://docs.github.com/en/actions/reference/runners/github-hosted-runners",
+  "noProductionSecrets": true,
+  "normalizedWorkspaceVersions": 180,
+  "rustVersion": "1.99.1"
+}

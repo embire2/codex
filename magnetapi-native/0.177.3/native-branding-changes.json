@@ -1,0 +1,374 @@
+{
+  "changes": [
+    {
+      "path": "codex-rs/cli/src/main.rs",
+      "before": "94a458f877ae643304249a6050dabd7dc525807f3c3c7920e579ac7de94c846c",
+      "after": "83504d2129e710c083a2b4e5e03a8f56f5186b22ff9fda5e5164588a9d3346f5"
+    },
+    {
+      "path": "codex-rs/exec/src/cli.rs",
+      "before": "1e961cca9351851b0fa70b7b3294fdc9fe4d5cfc2d09ac2472bb2ab641dddb67",
+      "after": "b9c2b546f1afcecbf28f00c13b9ccab82ef33e9e4c156288640eeb4595d90bc4"
+    },
+    {
+      "path": "codex-rs/tui/assets/tooltips.txt",
+      "before": "16a7c664b1dcd2789663a95a608f1f8cf19d768e03f729e3cfda492cf2917fb0",
+      "after": "0bc69f0da7dcf5f9e3a7008212343da90b61bde2f04d1706e9bd0345eb4d17eb"
+    },
+    {
+      "path": "codex-rs/tui/src/analytics/normalize.rs",
+      "before": "5f42b5ed7c7e42dfe2a92deabc110e8e6a00292a26fd767129dc81c4cbfe2a2e",
+      "after": "89bd9f8fd0c4611aa4e890f21d7229446535f489f3db624c712f9371e7001506"
+    },
+    {
+      "path": "codex-rs/tui/src/analytics/test_fixtures.rs",
+      "before": "fae84e0b529cff0c265cc0659c113a40a3217651ce8b5f0830e99cde14a03111",
+      "after": "08869bd72c19572b4cb9d3b6799443591fbff376ca9f3bb8a29ec08b19aa1d14"
+    },
+    {
+      "path": "codex-rs/tui/src/analytics/test_support.rs",
+      "before": "b6bdda721e44a4894c8b3975db72e969917675e71fa9d3f8d301f6ce698706fa",
+      "after": "b982eac0710af03029cf55496fd257b79cd9b3edc7f5e07ba649166dcfdf4440"
+    },
+    {
+      "path": "codex-rs/tui/src/app/agents_overview_new.rs",
+      "before": "1758c8d392300f4432b0e22d8d8b2b4503183848aaa28797c220a745e146de33",
+      "after": "f30122857017e03748f2811aa927eb00d2d52efad64bc5d80451275e86b21939"
+    },
+    {
+      "path": "codex-rs/tui/src/app/background_requests.rs",
+      "before": "9747e0a6c680688690f0a0514c70b72c282fe6ed596c4766207954339724cd7f",
+      "after": "3646340f524b2430d458de67e01173ff712aada6c589c2f997d6ccec5aa73ea7"
+    },
+    {
+      "path": "codex-rs/tui/src/app/config_panel.rs",
+      "before": "ac780c574c2ebbd724a9ae246ac01bfcb46b54ff256525780769bc5374bb38fb",
+      "after": "e4549c9f423a60635ff0a40b8f9f01680204d6da2dd4a71114cdf50c8efb4bee"
+    },
+    {
+      "path": "codex-rs/tui/src/app/config_persistence.rs",
+      "before": "a8ec78dbd9db5826727cb824c6836184df6ff46b75e908610e35ae5590f58cf8",
+      "after": "928650337e7fecff35342ba9cf7cda239fbaff433327b14ffd517a5e8e50e3fe"
+    },
+    {
+      "path": "codex-rs/tui/src/app/daemon_menu.rs",
+      "before": "4bf818d0767ea8d436e3a318a1c23ac4d569a7f3c50b7180a76d1568e0cc1c4f",
+      "after": "543a65f36c13b3ddfdbb0ced199d244eb9526096bfd27cdf3d28d804afd0fbcf"
+    },
+    {
+      "path": "codex-rs/tui/src/app/event_dispatch.rs",
+      "before": "0ab2ed677c3267dd3ea657730cad1fb2e6bc69fa123b77c28b2dcf7d20448523",
+      "after": "febafa1eaaa41ba88f11ec9574b4cff6ed70024d3c08550d3ae4561a62d40221"
+    },
+    {
+      "path": "codex-rs/tui/src/app/input.rs",
+      "before": "6601412e5cbebaa3800fc35daf89c1ab56a3454fa6b1e990b85ef151976e475f",
+      "after": "da310e43c72b0d1b3a8f3070626ceebce45d797c41fe928dd88d5c936d96258e"
+    },
+    {
+      "path": "codex-rs/tui/src/app/managed_worktree_creation.rs",
+      "before": "b34c3a0617fd4b0cec64580fa355876c4a1f781bb6c0ce651f21826d2ed37a64",
+      "after": "0c43ee944d2989d0c161e2b1f6e9a4027da63d8c7bc8ae9f48dff2b89acd7835"
+    },
+    {
+      "path": "codex-rs/tui/src/app/platform_actions.rs",
+      "before": "4e01e450392eb13d52373916ef115e2867c384bf7ac383db128e092284f2430d",
+      "after": "50aa6b39cc77ffd2398e7aa08928f0ea28f95a1ad7d828f35188cfbb1cf34d19"
+    },
+    {
+      "path": "codex-rs/tui/src/app/reconnect.rs",
+      "before": "f5f358b94c655a13896f0696fcfff0c56ae39a824d6491119514bb4d487e014d",
+      "after": "7d83dc77d042abe79856b9ff0b07d2160ab4ec0dd40d6e98bd4eac7ec0064a58"
+    },
+    {
+      "path": "codex-rs/tui/src/app/server_version_notice.rs",
+      "before": "4e06281c7ac989f6a31bb0f3d38e0c90d5f6261f571648d486d1b172c31d1f3b",
+      "after": "8548715df9445e3d980d87a42f35d089c69ee42de22881f843491911bb403557"
+    },
+    {
+      "path": "codex-rs/tui/src/app/startup.rs",
+      "before": "aad7c98bb637bb86e05445892ccbe940b162bab6b6faf24debd6ed15cfff6565",
+      "after": "6756bc695603ba5fb42c5f0dd0aa4fcd62a6f4487b4c1d3013c417f0fc4a8325"
+    },
+    {
+      "path": "codex-rs/tui/src/app/startup_prompts.rs",
+      "before": "1e701b77bcf47c422c6fd457ffd03c090d92877d0caea4b155a5bd892551c37f",
+      "after": "cc712de3b10f163586c522e99dccc462b31143541d8f10682d084851e96de647"
+    },
+    {
+      "path": "codex-rs/tui/src/app/startup_warnings.rs",
+      "before": "06fa9131ed62a442ec07890997c0e8e3b883b233e2d0f90d2f22d26b85b23516",
+      "after": "344d472196ee41538ca64fae69687c3af2ae77edfdac741067ce93c9ae0d870c"
+    },
+    {
+      "path": "codex-rs/tui/src/app/transcript_export.rs",
+      "before": "dd4431ff9f01f24205fc37f53c7bfab0481fb765f9f6a46c27da1d589063813b",
+      "after": "70aa192067eb5502cbe28e0a2764fb59f998634c4eb67e24f737b4621ee87f39"
+    },
+    {
+      "path": "codex-rs/tui/src/app/tui_mode_picker.rs",
+      "before": "56540045b09cee7de944884e5ef1769c0edc4d5a96bd2b7cce57ebb29b9add04",
+      "after": "3cbd5d8f94017df76324be64a2e5ee8f586b54e8d0019e0e8e90f76ee9729cc0"
+    },
+    {
+      "path": "codex-rs/tui/src/app/user_verification_errors.rs",
+      "before": "5a874d3e88f2d11cca2b858524e76df6c16644713e6847b99c279e2f81cd0c3b",
+      "after": "d93cd1341d854accbb2476a8b7981ba1055e4d0d020eba43752bfb2b6371110d"
+    },
+    {
+      "path": "codex-rs/tui/src/bottom_pane/approval_overlay.rs",
+      "before": "3cb5731a8e95b0537890a5e8c529fa3b8f75e72786dc8a9f356de50516efbe36",
+      "after": "c7fcb23f4147328121d8b8fd378ec33386b7d6a753ed00221befec337473afa6"
+    },
+    {
+      "path": "codex-rs/tui/src/bottom_pane/experimental_features_view.rs",
+      "before": "f6bd041a9b2e6177e02432c15566dd02ab12102009509a3b80bcda4805e50552",
+      "after": "d76620b9392acbed4f7bdb3a6ad33a00af45f30ce10ba7ab8d613fb7de3a0177"
+    },
+    {
+      "path": "codex-rs/tui/src/bottom_pane/feedback_view.rs",
+      "before": "1a386889ece8534c6ff0f4f9aeb2110d5e9bd60e04e79beac0b7ac59ced2fdcc",
+      "after": "548cac871549e54f47d09e541d685baf08e180662339cf1ea117abbc88c83055"
+    },
+    {
+      "path": "codex-rs/tui/src/bottom_pane/hooks_browser_view.rs",
+      "before": "3e0e44797daa17ded5beee35ea5c988ef226a91b9bb6054b94101c3a309526c3",
+      "after": "5060fc837d9f354ab75b61f0911b105194b1e09098b7b4059e752820a11317e2"
+    },
+    {
+      "path": "codex-rs/tui/src/bottom_pane/memories_settings_view.rs",
+      "before": "e0bcba1c700f8192c9760ab563125534701cb998989f6b8b6b37039fe240c260",
+      "after": "99f6e859aecb80310a4614a285ae6ebd3dccce68b25785b3d6991cf1f1b211d2"
+    },
+    {
+      "path": "codex-rs/tui/src/bottom_pane/status_line_setup.rs",
+      "before": "a8c3bbb8238a931ccae72db5dd27d91fea6c087c458b75429716b99b433c7b18",
+      "after": "bf5421799fd170178db79e2fbd16c55c786695056a9cdc32fb630e22d9e1459d"
+    },
+    {
+      "path": "codex-rs/tui/src/bottom_pane/title_setup.rs",
+      "before": "26d95f53fab7ba2e80341c828d64c683762b0e0a1d994ee841e6237eadf351fb",
+      "after": "b8c7c8c4107b54631a00540c205cb7b8ffe111f118cee65681b9dad73e3f94fc"
+    },
+    {
+      "path": "codex-rs/tui/src/chatwidget.rs",
+      "before": "c3c6e8fa53c4a0a412eb3f70ceaa51fc7a083af64d9b0cb5ae081f84d7440dce",
+      "after": "0352bd2eaca30b453bcdd46a8041c4317d271a66e2dd90cd98083502c785f096"
+    },
+    {
+      "path": "codex-rs/tui/src/chatwidget/connectors.rs",
+      "before": "e2a730acfc5ffb095c9f789ace6eb886ed67e34af9fb1aba1fb460c2363b6847",
+      "after": "b67f84dd7e517daae50a17aa10f267be71ab30929a5b990a60b70e08de47cca7"
+    },
+    {
+      "path": "codex-rs/tui/src/chatwidget/notifications.rs",
+      "before": "0048c5aa7266f574ec4f1332dbd036349eaed548915982133794f7d819ae5332",
+      "after": "5e5cde8221180e41eedc2afe08527e72eda17c46ca5156e9ba4e0147e756d2cf"
+    },
+    {
+      "path": "codex-rs/tui/src/chatwidget/permission_popups.rs",
+      "before": "b51b084057d900135b8b8d7c224861063feb5d02b6044ed94258171ab3574d27",
+      "after": "53a3a06969ef19c512e30a111b4ec0b11b18ba7bac40adf777e8fa0d1e82bde7"
+    },
+    {
+      "path": "codex-rs/tui/src/chatwidget/permissions_menu.rs",
+      "before": "a477d0567b2e8687181e0da3a5959f368620d8800714c2a6b5f56de88dd0f14a",
+      "after": "9c1266762cfa24b665013d26dc6f5d9bf253705474dec257e55e193f66028d85"
+    },
+    {
+      "path": "codex-rs/tui/src/chatwidget/plugin_catalog.rs",
+      "before": "05390dd42bac6bf4e43d462e230bd2f81b13cb163e6b5dd08b66b5cfd498ce90",
+      "after": "7873efd80c20989445ebfb0f17361d19d359fc7731034bf0814fbdc3186db411"
+    },
+    {
+      "path": "codex-rs/tui/src/chatwidget/provider_error.rs",
+      "before": "0dd39b379b1c7bc566209ad45bdc50bab4fe9bf10732d2edf442731c403ecfb8",
+      "after": "08ca6bb5ab77dd9514b9556bcdedc0ab184d68bde97252caf927369876b6a437"
+    },
+    {
+      "path": "codex-rs/tui/src/chatwidget/replay.rs",
+      "before": "f25b4f336f0ccc47b91eb41faa09c0bf6a075476a6928b6e3655875104b11bba",
+      "after": "55dc60ff61bf5995d20a7c9d701760106101ebce097fb847a3e016784d15a97d"
+    },
+    {
+      "path": "codex-rs/tui/src/chatwidget/safety_buffering.rs",
+      "before": "d5b694d6fc809a2577206845c9fed4676d1447a7769781b54d2b037e07706fec",
+      "after": "ee2418b815bc2679e9a6b67b96b032a54f4faf6a09c247257a8b14cf84978641"
+    },
+    {
+      "path": "codex-rs/tui/src/chatwidget/slash_dispatch.rs",
+      "before": "5996a3911189a26c85b88fc08aeebdc59d07dffb98979535ad931e3a2cb327c0",
+      "after": "899cace941482ee930f0ea52c4e7648a35ddac75830259f05fa3de55cf64aac9"
+    },
+    {
+      "path": "codex-rs/tui/src/chatwidget/tui_mode_picker.rs",
+      "before": "fef79f2c62d0b91f5ec7ef8087edbdb216519eec46cb35906987c26db5aa6902",
+      "after": "655b9bd50cac88555797cf51d79235372409bb83848cb5bce975828a9ea83703"
+    },
+    {
+      "path": "codex-rs/tui/src/chatwidget/turn_runtime.rs",
+      "before": "e2281479d8e6af440333955e4edc4091dafe482e317aeaaf228746a2c2c75096",
+      "after": "c624ab6c5437f87562d9bd1b73b666f5190064d5b3670613a282a05c895fb153"
+    },
+    {
+      "path": "codex-rs/tui/src/chatwidget/windows_sandbox_prompts.rs",
+      "before": "d1c987c556796db6bbc6d6523000c89198ce467a5f597b6b7be8b3d220bc56c1",
+      "after": "c6441095555a1a54442739760cd29faae7d1a732f16b3525a34f8c616e4337ba"
+    },
+    {
+      "path": "codex-rs/tui/src/cli.rs",
+      "before": "762ef380fe544081ed67dc7a138c0638db1f95b96411f2e62ae2a5ea2dcefef7",
+      "after": "0cc11a861c683f0caa135a8ca63fb947f5e8bd8d65d8dad9b95a2b7ac9439067"
+    },
+    {
+      "path": "codex-rs/tui/src/daemon_recovery.rs",
+      "before": "2d7b543129af906d6447cff016d2760226371f710c415f6f241093b72ffbc11d",
+      "after": "2682acaa12250cc82b38389180c34629a64e24f207f2f3a68dc4a5436ecc804c"
+    },
+    {
+      "path": "codex-rs/tui/src/daemon_startup.rs",
+      "before": "8488bb1d70969766045d38299de93bfd355ba3298b475acaecd6ed010f6d45b1",
+      "after": "068e4444b02d22fda72714ec3d115c86ee3692326b5d5f4d7575b10debfc3e71"
+    },
+    {
+      "path": "codex-rs/tui/src/external_agent_config_migration/model.rs",
+      "before": "a9dc2eac3abef1d9eefa8ff9a4dda68f1aa4cb03049f741bddb7acaac701b4b4",
+      "after": "6074231a5eb84548511a136b12a618a0333af3153be696ac9dd9bc9a70a25fd7"
+    },
+    {
+      "path": "codex-rs/tui/src/external_agent_config_migration/render.rs",
+      "before": "3f40eaac292953addd56cc07a6298514e2d1b851df94ff16cd6eb9caa4ccc4d6",
+      "after": "98623b793fb182ddea462ea767197abcb801279042c5bce8446d12189b2ac962"
+    },
+    {
+      "path": "codex-rs/tui/src/goal_files.rs",
+      "before": "174a4fb9220bdf4d0e1bfef15116b1c67f9cb46702cc4f221c143a7180daf00f",
+      "after": "298dd4497184503e90e9ae06a2a8b21def0bc4bc94ba0e2d9b572920107fca79"
+    },
+    {
+      "path": "codex-rs/tui/src/history_cell/approvals.rs",
+      "before": "efb4990046f01a6c2c1f6be12e880b12b34e91c0674cf6c0ce2a6f71fd607b1d",
+      "after": "182db2b2b0a9e03fd457878c3a939ee94ab168b4193c00eaf8bac6ae96153ddc"
+    },
+    {
+      "path": "codex-rs/tui/src/history_cell/delegated_message.rs",
+      "before": "a781e4e21e71d6326a97fd71f73cec09832b3e9a10f24d599635e427b67a2aeb",
+      "after": "c5b30f9b04ed0bffba1ad7586f6922dd7c3a118895b98f6bb557ce7e863a4dd2"
+    },
+    {
+      "path": "codex-rs/tui/src/history_cell/session.rs",
+      "before": "e607d322b6f9580329ede566a375e68c53a0a6b6a214d764be250f8f128badf3",
+      "after": "58811992f2292e93fd6ed1997d1c1b2823bb7dd9c2c952701b7f85c531105db9"
+    },
+    {
+      "path": "codex-rs/tui/src/ide_context/ipc.rs",
+      "before": "5f94ea1b871b855391fd0727080b4caf8fd010a3ff4d4d8b21d89c273bb2536d",
+      "after": "64bc390711629c4ff461a48dfbba1a767650c10a2c9bc39cd928b969e73e10a1"
+    },
+    {
+      "path": "codex-rs/tui/src/keymap.rs",
+      "before": "98b3c86046653f90be8b0d3a718d085ecb772e80b519bea4a1ce69335ddd4d7b",
+      "after": "e63c126b898a7eb279dff80da0f1ed6bc63899076f4ffbe6750ad1255ac79ecb"
+    },
+    {
+      "path": "codex-rs/tui/src/keymap_setup/debug.rs",
+      "before": "fb874a165813897bad876fd538197e04c734064bb0b0a39a018a7e93764ed693",
+      "after": "f82ce2be861308a6ec55b92401d5d570a7810fb27bff29ea9b404b97cfb4f1aa"
+    },
+    {
+      "path": "codex-rs/tui/src/keymap_setup/picker.rs",
+      "before": "f462b50cac91e94985c47855bdfcaf391be66ca53783ca2a62c47e3c866ff14b",
+      "after": "a38e4f2b2a97c60669c79a3d343a848df6c5e55cd2d1f845679498d756e75b39"
+    },
+    {
+      "path": "codex-rs/tui/src/lib.rs",
+      "before": "32540588c9e00400b64fe12b7e595c088f677fbe5cd07a4765f8039161ab459a",
+      "after": "304e77c1d0c554dc27a226b15e0f3ee4c2e4c41e15813b4aee1e910b8d0c68a9"
+    },
+    {
+      "path": "codex-rs/tui/src/model_migration.rs",
+      "before": "a96083ab612a06364931b49df3eb4bb9be03a93a77951a67b9baed50271d8a64",
+      "after": "09ce701a25d52d1b3a99b82fb708dd227e547b21ce847e6061be2fdece527f41"
+    },
+    {
+      "path": "codex-rs/tui/src/onboarding/bedrock.rs",
+      "before": "95858252f3bedc95fd6cc14064162033ad06fa6d8baa637c3737a7214dcee696",
+      "after": "1f642021613a0265be0fe20570f5ce5b8d4de44b1184e221f22ad320f931548d"
+    },
+    {
+      "path": "codex-rs/tui/src/onboarding/gcp.rs",
+      "before": "9942ae11452262a3fc263ea72206ff601dc439cb615b440bffba733dfee4e47a",
+      "after": "5279ef20c9aac75937d6273bce28c918ee2fa32d35268610a5f2f4af12eb9395"
+    },
+    {
+      "path": "codex-rs/tui/src/onboarding/trust_directory.rs",
+      "before": "6bb26b2080c2185f4daf06ba2a598c7d386d0d65c9ccb2744dc6a5a883532dbc",
+      "after": "e049d55a374dad39614b4163960e5ed0f678cb69be771bc8c987f74b90ff952d"
+    },
+    {
+      "path": "codex-rs/tui/src/onboarding/welcome.rs",
+      "before": "d5bb449975ea238ffe21bb91478adf006b70a2ff6712fb96cd3d98e5f26a52d7",
+      "after": "9701b899f89a99ba7e957e918eaf9bb7bc1101e57a5bb506ac4344dda3d192e2"
+    },
+    {
+      "path": "codex-rs/tui/src/permission_discovery.rs",
+      "before": "434ba72c9152839a945565dcb14d4875cc9a1d062e918e83560d8809b60b8b11",
+      "after": "2adc53956ce1f3e1553100580ca28f7501a910900e6fd572808d2663b2ef5ef9"
+    },
+    {
+      "path": "codex-rs/tui/src/pets/catalog.rs",
+      "before": "7ffd87faa974355098b823ad2876678d503bc83439bd5f4c9be2b0cbe15ba022",
+      "after": "8ffee29fcc084d60470e44094e5d093f5ddb79a14b798b9427331f4264b6a67e"
+    },
+    {
+      "path": "codex-rs/tui/src/session_archive_commands.rs",
+      "before": "5854e727b7d364bd2813a8eb41edf1f6ea4e5dad6bb55ea2283c573b812bf395",
+      "after": "7b01c41f5a39eaa2d6a0c98aa1ecbe533856c06dfb866e5a043eb81c63a6b6ec"
+    },
+    {
+      "path": "codex-rs/tui/src/session_queue_commands.rs",
+      "before": "c65539c640054dcfcf1508bc94da3c42c41085016674c6e0b85d11071e8c73b9",
+      "after": "54787305c735bad25028e496f054a2a0a0bc2faebe3aca4b1164f89961fc6b2a"
+    },
+    {
+      "path": "codex-rs/tui/src/slash_command.rs",
+      "before": "9f513b09f7256a19feb0c5f456bb029d57d0356fe136369d9a9922000bc41be9",
+      "after": "cc21cd4580aa6284262aa17b34569c1691bb3fb039d9626bb26a8adf27ec05dc"
+    },
+    {
+      "path": "codex-rs/tui/src/startup_draft.rs",
+      "before": "f3a6bdc3c7d298826f3afad7559c79c1aca16385d793a155a0ca970f5bac83fa",
+      "after": "94868af47dec27b05088ce492c22b0ebcfbead2b74c9ced37fe1f5c6138a5baf"
+    },
+    {
+      "path": "codex-rs/tui/src/startup_orchestration.rs",
+      "before": "38bdfe78453525ee5e6db6e9c0c800633a6a16771b912aeddc12cee6e4c9d105",
+      "after": "6351f780b41637242adb99e931c58720a2b5517d4cc3f318bb7b48fd10535aee"
+    },
+    {
+      "path": "codex-rs/tui/src/status/remote_connection.rs",
+      "before": "d628f958693419dd348d55af6a00f7878cd85a0108e0c9abdfcdb2bb1a242665",
+      "after": "a0f4c842b1789f1ba30fc0f710f34e70dd548cae71c2b3a8f2c60de38643a813"
+    },
+    {
+      "path": "codex-rs/tui/src/task_mentions.rs",
+      "before": "056384be9726f634dbfa26aae934dc30f1b14f62bb8d604240a8d2208532b49e",
+      "after": "2dceb22046ff2837598fb5b4765dc5aea55cce8bfee8311d6fb106fa88e7c93d"
+    },
+    {
+      "path": "codex-rs/tui/src/terminal_capabilities/images.rs",
+      "before": "f55cdb9de71013f0d7475e959f67856e7f7b66e9cc49e970cc5059443a3282b2",
+      "after": "08aa344b8ccb87d7331c5e9296eb8ed9b28cc6fbd34a4f4a474e75304ae55309"
+    },
+    {
+      "path": "codex-rs/tui/src/thread_transcript.rs",
+      "before": "f1e804c68092a0df9266d178187f120245516ed894eafc1d7260462103ec446d",
+      "after": "b3fb08d8f7a302c950d5f931c7a6036207cd09a36cc9f2b93d5dde12548bc7f3"
+    },
+    {
+      "path": "codex-rs/tui/src/tooltips.rs",
+      "before": "f2b3ca0631db8fdcbdf108f12b90ceaa2356fa3e01a8ec83c53fc592bd736a9b",
+      "after": "5cb2cbb566ad33e54206e51cbb98aaf951db431b353fb6189969a1cb959ee898"
+    }
+  ]
+}
