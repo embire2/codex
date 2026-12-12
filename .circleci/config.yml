@@ -1,0 +1,89 @@
+version: 2.1
+
+parameters:
+  run_hosted_qa:
+    type: boolean
+    default: false
+  reviewed_revision:
+    type: string
+    default: ""
+  free_quota_verified:
+    type: boolean
+    default: false
+  free_credit_reserve:
+    type: integer
+    default: 0
+  artifact_retention_days:
+    type: integer
+    default: 0
+
+jobs:
+  windows-hosted:
+    machine:
+      image: windows-server-2022-gui:current
+      shell: pwsh.exe -NoProfile
+    resource_class: windows.medium
+    working_directory: ~/magnetapi-native-0175
+    environment:
+      MAGNET_REVIEWED_REVISION: << pipeline.parameters.reviewed_revision >>
+      MAGNET_FREE_CREDIT_RESERVE: << pipeline.parameters.free_credit_reserve >>
+      MAGNET_ARTIFACT_RETENTION_DAYS: << pipeline.parameters.artifact_retention_days >>
+      MAGNET_CI_PIPELINE_ID: << pipeline.id >>
+      MAGNET_CHECKOUT_REPO_ID: << pipeline.git.repo_id >>
+      MAGNET_CHECKOUT_REPO_URL: << pipeline.git.repo_url >>
+      MAGNET_CHECKOUT_REPO_OWNER: << pipeline.git.repo_owner >>
+      MAGNET_CHECKOUT_REPO_NAME: << pipeline.git.repo_name >>
+      MAGNET_CHECKOUT_REVISION: << pipeline.git.revision >>
+      MAGNET_CONFIG_REPO_NAME: << pipeline.config.repository.name >>
+      MAGNET_CONFIG_REPO_URL: << pipeline.config.repository.url >>
+      MAGNET_CONFIG_REVISION: << pipeline.config.sha >>
+      MAGNET_CONFIG_REF: << pipeline.config.ref >>
+      MAGNET_CONFIG_FILE_PATH: << pipeline.config.file_path >>
+    steps:
+      - run:
+          name: Verify exact public branch and reviewed revision before credential-free checkout
+          no_output_timeout: 2m
+          command: |
+            @'
+            import os,re,subprocess
+            assert os.environ['CIRCLE_BRANCH']=='magnetapi/coderx-win-upgrade-2054-20261210'
+            assert not os.environ.get('CIRCLE_PULL_REQUEST') and not os.environ.get('CIRCLE_PR_NUMBER')
+            allowed_urls=['https://github.com/embire2/codex','https://github.com/embire2/codex.git','git@github.com:embire2/codex.git']
+            assert os.environ['MAGNET_CHECKOUT_REPO_ID']=='1207130646'
+            assert os.environ['MAGNET_CHECKOUT_REPO_OWNER']=='embire2' and os.environ['MAGNET_CHECKOUT_REPO_NAME']=='codex'
+            assert os.environ['MAGNET_CHECKOUT_REPO_URL'] in allowed_urls
+            assert os.environ['MAGNET_CONFIG_REPO_NAME']=='embire2/codex' and os.environ['MAGNET_CONFIG_REPO_URL'] in allowed_urls
+            assert os.environ['MAGNET_CONFIG_REF']=='refs/heads/magnetapi/coderx-win-upgrade-2054-20261210'
+            assert os.environ['MAGNET_CONFIG_FILE_PATH']=='.circleci/config.yml'
+            revision=os.environ['CIRCLE_SHA1'];assert re.fullmatch('[a-f0-9]{40}',revision)
+            assert revision==os.environ['MAGNET_REVIEWED_REVISION']
+            assert revision==os.environ['MAGNET_CHECKOUT_REVISION']==os.environ['MAGNET_CONFIG_REVISION']
+            assert int(os.environ['MAGNET_FREE_CREDIT_RESERVE'])>=2000
+            assert int(os.environ['MAGNET_ARTIFACT_RETENTION_DAYS'])==30
+            git_env={k:v for k,v in os.environ.items() if k.upper() in ['PATH','HOME','TMPDIR','LANG','LC_ALL','SYSTEMROOT','WINDIR','COMSPEC','PATHEXT','USERPROFILE']}
+            git_env.update(GIT_CONFIG_NOSYSTEM='1',GIT_CONFIG_GLOBAL=os.devnull,GIT_TERMINAL_PROMPT='0')
+            subprocess.run(['git','-c','credential.helper=','init','control'],env=git_env,check=True,timeout=30)
+            subprocess.run(['git','-C','control','-c','credential.helper=','-c','http.extraHeader=','fetch','--depth=1','https://github.com/embire2/codex.git',revision],env=git_env,check=True,timeout=90)
+            subprocess.run(['git','-C','control','checkout','--detach','FETCH_HEAD'],env=git_env,check=True,timeout=30)
+            '@ | python -
+            if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - run:
+          name: Exercise native archive integrity, offline npm and simultaneous installation
+          no_output_timeout: 4m
+          command: |
+            python control/magnetapi-native/0.175.0/qa.py
+            exit $LASTEXITCODE
+
+workflows:
+  win-upgrade-2054:
+    when:
+      and:
+        - << pipeline.parameters.run_hosted_qa >>
+        - << pipeline.parameters.free_quota_verified >>
+    jobs:
+      - windows-hosted:
+          filters:
+            branches:
+              only: magnetapi/coderx-win-upgrade-2054-20261210
+            tags:
+              ignore: /.*/
