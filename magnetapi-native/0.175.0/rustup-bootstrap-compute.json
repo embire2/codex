@@ -1,0 +1,6 @@
+{
+  "win32-arm64": {
+    "url": "https://static.rust-lang.org/rustup/archive/1.28.2/aarch64-pc-windows-msvc/rustup-init.exe",
+    "sha256": "de9f7d29ccd39efa59a3dda3ec363b396e09b92681229b9b8f6aaa4c84285e9c"
+  }
+}
